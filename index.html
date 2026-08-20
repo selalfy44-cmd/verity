@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color:cadetblue;
+        }
+        #links {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+
+
+        }
+        a {background-color:goldenrod;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: solid;
+            animation: forwards;
+           
+        }
+        img {
+            border: 5px solid yellow;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="images/Verity minecraft!!.jpg" width="200" height="200" alt="verity">
+    <br>
+    <audio  controls id="audio1">
+        <source src="audio/Verity-2026-08-20-15-28-Hello,-I'm-Verity,-your-personal-helper-friend..mp3" type="audio/mpeg">
+    </audio>
+    <br>
+    <audio  controls id="audio2"> 
+        <source src="audio/Verity-2026-08-20-17-25-I-see-that-you-feel-bored-I-have-an-idea-I-can-g.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <div id="links" style="display:none;">
+
+       <a href="my_project.html"> you can go shopping</a>
+       <a href="333.html"> you can read about some character</a>
+       <a href="EL3AZAMA.html"> what also you can do , I know you can learn more about AI</a>
+
+     </div>  
+     <script>
+        const audio1 = document.getElementById('audio1');
+        audio1.addEventListener('ended', () => {
+            audio2.play();
+        });
+        const audio2 = document.getElementById('audio2');
+        audio2.addEventListener('ended', () => {
+            const links = document.getElementById('links');
+            links.style.display = 'flex';
+        });
+        const links = document.getElementById('links');
+        linksDiv.style.display = 'flex';
+        audio2.addEventListener('ended', () => {
+            const links = document.getElementById('links');
+            links.style.display = 'flex';
+        });
+            linksDiv.style.display = 'flex';
+                
+    
+
+
+     </script>
+
+
+</body>
+</html>
